@@ -3,7 +3,7 @@
 > **Immutable BLAKE3 Merkle Mountain Range (MMR) Ledger, Zero-Knowledge Per-Field AEAD & Time-Travel Provenance Engine**  
 > *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
 
-[![Release](https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-ledger-dist/releases/tag/v0.2.0)
+[![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-ledger-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
@@ -40,7 +40,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `5c3c9da934be7151c32109f6b8589807986a13e55524a3d18b9094cf462cf379` | [Download (6.9 MB)](https://rmediatech.com/bin/sovereign-ledger) |
+| **Linux (Static Musl)** | `x86_64` | `1f319c1aee00d47d62a53da439a6a7ddc3ad84b55118d6ada1d2a3993913b8d2` | [Download (5.7 MB)](https://rmediatech.com/bin/sovereign-ledger) |
 
 ### 1-Click Stream Download & Installation
 ```bash
