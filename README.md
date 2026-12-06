@@ -109,7 +109,7 @@ We permanently reject superficial mocks. `sovereign-ledger` is tempered across a
 
 ```bash
 # Verify cryptographic release provenance
-$ aletheia scan /path/to/sovereign-ledger
+$ gpg --verify SHA256SUMS.asc SHA256SUMS && sha256sum -c SHA256SUMS --ignore-missing
 
 # Verify detached OpenPGP signature
 $ gpg --verify sovereign-ledger.asc sovereign-ledger
