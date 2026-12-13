@@ -1,13 +1,13 @@
 # 🏛️ SovereignLedger (`sovereign-ledger-dist`) — Official Distribution & Verification Hub
 
 > **Immutable BLAKE3 Merkle Mountain Range (MMR) Ledger, Zero-Knowledge Per-Field AEAD & Time-Travel Provenance Engine**  
-> *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
+> *Zero cloud dependencies • Memory-safe native engine • Static standalone native binary • 100% Adversarial TDD Tested*
 
 [![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-ledger-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-32%2F32%20Passed%20(100%25)-brightgreen.svg)](#)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20(Static%20x86_64)-blue.svg)](#)
 [![Arch](https://img.shields.io/badge/Arch-x86__64%20%7C%20aarch64-blueviolet.svg)](#)
 [![Provenance](https://img.shields.io/badge/Provenance-GPG%20Signed%20(SOVEREIGN--SIGN--01)-blueviolet.svg)](SOVEREIGN_RELEASE_KEY.asc)
 [![Security Standard](https://img.shields.io/badge/security-AGY--RULE--SOVEREIGN-green.svg)](https://rmediatech.com)
@@ -21,7 +21,7 @@
 
 ## 🏛️ Overview
 
-**SovereignLedger** is an enterprise-grade, zero-cloud cryptographic immutable ledger engineered for micro-provenance event anchoring, tamper-evident audit chains, and non-repudiable system telemetry. Engineered as a high-concurrency, in-process authority ledger in safe Rust, it eliminates blockchain mining, external tokens, and cloud dependencies while delivering microsecond cryptographic guarantees.
+**SovereignLedger** is an enterprise-grade, zero-cloud cryptographic immutable ledger engineered for micro-provenance event anchoring, tamper-evident audit chains, and non-repudiable system telemetry. Engineered as a high-concurrency, in-process authority ledger as a memory-safe native engine, it eliminates blockchain mining, external tokens, and cloud dependencies while delivering microsecond cryptographic guarantees.
 
 ### Core Capabilities
 * **BLAKE3 Merkle Mountain Range (MMR)**: Evaluates append-only leaves into an immutable cryptographic hash chain at multi-gigabyte-per-second SIMD speeds with logarithmic inclusion proofs.
@@ -29,7 +29,7 @@
 * **Zero-Knowledge Field-Level AEAD**: Encrypts sensitive transaction fields (PII, session tokens, audit payloads) using authenticated ChaCha20-Poly1305 encryption.
 * **Ed25519 Authority Verification**: Replaces slow public mining with deterministic asymmetric Ed25519 digital signatures.
 * **Single-Schema SQLite WAL Storage**: Backed by a pristine, single-schema SQLite WAL engine rebuildable in atomic sub-second execution with zero migration spaghetti.
-* **Single Standalone Static Binary**: Statically linked against Musl libc with zero external runtime dependencies.
+* **Single Standalone Static Binary**: Statically linked against static libc with zero external runtime dependencies.
 
 ---
 
@@ -39,7 +39,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `1f319c1aee00d47d62a53da439a6a7ddc3ad84b55118d6ada1d2a3993913b8d2` | [Download (5.7 MB)](https://rmediatech.com/bin/sovereign-ledger) |
+| **Linux (Static x86_64)** | `x86_64` | `1f319c1aee00d47d62a53da439a6a7ddc3ad84b55118d6ada1d2a3993913b8d2` | [Download (5.7 MB)](https://rmediatech.com/bin/sovereign-ledger) |
 
 ### 1-Click Stream Download & Installation
 ```bash
